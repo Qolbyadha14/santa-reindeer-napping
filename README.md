@@ -8,16 +8,16 @@ One wordless PNG drawn by a deterministic stdlib-only Python program
 (own scanline rasteriser, zlib PNG writer, no Pillow, no network,
 no random, no clock).
 
-## Entry (v1) — Snoozed Through Takeoff
+## Entry (v2) — Bath Night Ran Long
 
-A big reindeer sleeps curled on the snow, head pillowed on a wrapped
-present, sleep bubbles drifting from its muzzle. The harness is half
-on, three ways: the bell collar sits askew, the chest strap is buckled
-only at the top with its loose end dangling unbuckled to the snow, and
-the reins droop slack across the snow to the loaded sleigh. Santa
-stands by the sleigh, arms crossed, one boot tapping, staring at the
-culprit — who has also snoozed a tipped-over alarm clock in the
-foreground. No words, no letters, no numerals: one joke.
+The reindeer has fallen asleep in a clawfoot bathtub full of bubbles,
+head lolling over the rim, one leg draped over the front, a rubber
+duck riding the foam and the faucet still dripping. The harness is
+half on: the bell collar sits askew and its loose strap dangles
+unbuckled down the tub front, while one slack rein trails across the
+snow to the loaded, waiting sleigh. Santa stands arms akimbo, boot
+tapping, staring at the culprit. No words, no letters, no numerals:
+one joke.
 
 1024×1024 PNG, well under the 1 MiB gate.
 
